@@ -1,4 +1,4 @@
-# File Encryption Tool
+# File Encryption 
 
 Encrypt any file with a password. Decrypt only with the correct password.
 
